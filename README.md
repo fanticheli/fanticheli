@@ -63,7 +63,7 @@ I've been working in tech since 2010, when I started at 16, building systems end
 | [**claudiao**](https://github.com/fanticheli/claudiao) | CLI published on npm that installs and manages agents, skills, hooks and plugins for Claude Code. |
 | [**threat-modeler-ai**](https://github.com/fanticheli/threat-modeler-ai) | Automated threat modeling: upload your architecture diagram and get detected components, STRIDE threats, risk scoring and countermeasures in real time. Claude Vision, NestJS, BullMQ and SSE streaming. |
 | [**biblia-postech-ia-para-devs**](https://github.com/fanticheli/biblia-postech-ia-para-devs) | Browsable AI study guide for developers, organized in 5 phases. |
-| [**lanchonete-creusa**](https://github.com/fanticheli/lanchonte-creusa-hexa) | Ordering system built twice, with hexagonal architecture and with Clean Architecture, infrastructure in Terraform and deployment on Kubernetes. |
+| [**lanchonete-creusa**](https://github.com/fanticheli/lanchonte-creusa-clean-arch) | Restaurant ordering system in Node.js and MongoDB with Clean Architecture, automated tests, Docker and CI, deployed on Kubernetes with infrastructure in Terraform. Also built with [hexagonal architecture in NestJS](https://github.com/fanticheli/lanchonte-creusa-hexa). |
 
 ## 🤝 Let's talk
 
